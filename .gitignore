@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Builds
+api/dist/
+web/.next/
+web/out/
+web/next-env.d.ts
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+api/.env
+web/.env.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
